@@ -7,4 +7,4 @@ jobs:
     - name: Checkout Repo
       uses: actions/checkout@v3
     - name: Run Feed Generator
-    uses: harbidam/CSC320Damond-podcast-generator@main
+      uses: harbidam/CSC320Damond-podcast-generator@main
